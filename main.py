@@ -33,6 +33,7 @@ def main():
     assert 1 <= len(LINE) <= 139, "entry line outside 1-139 chars"
     assert "\n" not in LINE.strip(), "entry line must be a single line"
     assert LINE.strip(), "entry line must not be blank"
+    assert LINE == LINE.strip(), "entry line must not carry surrounding whitespace"
 
     if len(sys.argv) > 1:
         path = sys.argv[1]
